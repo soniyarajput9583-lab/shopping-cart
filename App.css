@@ -1,0 +1,50 @@
+   body{
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      background: linear-gradient(to right,#74ebd5,#ACB6E5);
+     }
+     .container{
+      text-align: center;
+      padding: 30px;
+     }
+     .products{
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+     }
+     .card{
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      width: 220px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+     }
+     .card img{
+      width: 100%;
+      border-radius: 10px;
+     }
+     button{
+      background: #333;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+     }
+     button:hover{
+      background: black;
+     }
+     .cart-section{
+      margin-top: 50px;
+     }
+     .card-item{
+      background: white;
+      width: 300px;
+      margin: 15px auto;
+      padding: 15px;
+      border-radius: 15px;
+      
+     }
