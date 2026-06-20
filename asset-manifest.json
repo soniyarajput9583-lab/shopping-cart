@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/shopping-cart/static/css/main.c3f06330.css",
-    "main.js": "/shopping-cart/static/js/main.6ac2caae.js",
-    "static/js/453.a7d99afe.chunk.js": "/shopping-cart/static/js/453.a7d99afe.chunk.js",
-    "index.html": "/shopping-cart/index.html",
-    "main.c3f06330.css.map": "/shopping-cart/static/css/main.c3f06330.css.map",
-    "main.6ac2caae.js.map": "/shopping-cart/static/js/main.6ac2caae.js.map",
-    "453.a7d99afe.chunk.js.map": "/shopping-cart/static/js/453.a7d99afe.chunk.js.map"
+    "main.css": "/weather-app/static/css/main.ce9a41ff.css",
+    "main.js": "/weather-app/static/js/main.c0580005.js",
+    "static/js/453.a7d99afe.chunk.js": "/weather-app/static/js/453.a7d99afe.chunk.js",
+    "index.html": "/weather-app/index.html",
+    "main.ce9a41ff.css.map": "/weather-app/static/css/main.ce9a41ff.css.map",
+    "main.c0580005.js.map": "/weather-app/static/js/main.c0580005.js.map",
+    "453.a7d99afe.chunk.js.map": "/weather-app/static/js/453.a7d99afe.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.c3f06330.css",
-    "static/js/main.6ac2caae.js"
+    "static/css/main.ce9a41ff.css",
+    "static/js/main.c0580005.js"
   ]
 }
